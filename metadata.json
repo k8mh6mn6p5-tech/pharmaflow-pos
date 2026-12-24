@@ -1,0 +1,5 @@
+{
+  "name": "PharmaFlow POS & Inventory",
+  "description": "A modern, React-based Pharmacy Management System featuring Point of Sale (POS), Inventory tracking with expiry alerts, and an AI-powered Pharmacist Assistant using Gemini for drug interaction checks and recommendations.",
+  "requestFramePermissions": []
+}
